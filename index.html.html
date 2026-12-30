@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Yagoop A — Piping Design & Mechanical Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-2: #22d3ee;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 18px 64px;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    a:hover {
+      color: var(--accent);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 24px;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 24px;
+    }
+
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 16px;
+      object-fit: cover;
+      object-position: top center;
+      border: 2px solid var(--accent);
+      background: #1e293b;
+    }
+
+    .role {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.98rem;
+      margin-top: 4px;
+    }
+
+    .meta, .links {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 26px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .item {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .item h3 {
+      font-size: 0.98rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .muted { color: var(--muted); font-size: 0.92rem; }
+
+    ul { padding-left: 18px; }
+    li { margin-bottom: 6px; }
+
+    @media (max-width: 640px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .avatar { margin: 0 auto; }
+      .meta, .links { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <!-- Un IMG_8362.jpeg photo-va same folder-la "profile.jpg" nu rename panni upload pannu -->
+      <img src="profile.jpg" alt="Mohamed Yagoop A" class="avatar" />
+      <div>
+        <h1>MOHAMED YAGOOP A</h1>
+        <div class="role">Junior Piping Design Engineer | Piping Drafter | GET (Mechanical / Piping)</div>
+        <div class="meta">
+          <span>Deira, Dubai, UAE</span>
+          <span>•</span>
+          <span>UAE Visit Visa (Immediate Joiner Available through Jan 15, 2027)</span>
+        </div>
+        <div class="links">
+          <a href="tel:+971507323526">+971 50 732 3526</a>
+          <a href="mailto:abdulhathi100@gmail.com">abdulhathi100@gmail.com</a>
+          <a href="https://www.linkedin.com/in/mohamed-yagoop-a-2b97612b1" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/abdulhathi100-blip" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="muted">
+        B.E. Mechanical Engineering graduate (2026, CGPA 8.2/10) trained in AutoCAD 2D, AVEVA E3D,
+        Intergraph SmartPlant 3D, and Primavera P6 for EPC Oil &amp; Gas drafting and coordination. Working
+        knowledge of ASME B31.3 with awareness of PMS, ASTM material grades, and piping class selection.
+        Mentored by a Dubai-based EPC professional.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Technical Skills</h2>
+      <div class="grid-2">
+        <div class="item">
+          <h3>AutoCAD 2D Drafting</h3>
+          <p class="muted">P&amp;ID, Piping GAD (Plan, Section &amp; Elevation with BOP / EL / TOS callouts), Isometrics, Plot Plans, Pipe Support Fabrication Details, Brownfield Tie-In Sketches, Underground Piping Layouts.</p>
+        </div>
+        <div class="item">
+          <h3>3D Modeling &amp; Planning (Training)</h3>
+          <p class="muted">AVEVA E3D (grids, pipe rack, equipment &amp; nozzle orientation, spec-driven routing, supports, clash checks, Isodraft, Draw), Intergraph SmartPlant 3D, Primavera P6 (WBS, milestones, sequencing).</p>
+        </div>
+        <div class="item">
+          <h3>Piping Material &amp; Codes</h3>
+          <p class="muted">PMS, ASTM grades, ASME B31.3; B16.5, B16.9, B16.11, B16.34, B16.20, B16.21, B36.10M, B36.19M.</p>
+        </div>
+        <div class="item">
+          <h3>Documents &amp; Tools</h3>
+          <p class="muted">PFD, Line Designation Tables, MTO / BOM Sheets, Pipe Support Standards, Vendor GA Drawings, Gulf / ADNOC-style title blocks, MS Excel, Python (Basics).</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Portfolio Projects</h2>
+      <ul>
+        <li><strong>AVEVA E3D Piping &amp; Drafting Portfolio:</strong> 3D piping models, isometrics, GADs, and MTO outputs built during EPC piping training.</li>
+        <li><strong>Primavera P6 Piping Schedule Portfolio:</strong> WBS, milestones, activity sequencing, and schedule tracking for piping workflows.</li>
+        <li><strong>Pipe Schedule Suggestion Script (Python):</strong> Engineering calculation script taking operating pressure and temperature inputs to suggest an applicable pipe schedule.</li>
+        <li><strong>Analysis and Optimization of Heat Exchanger System:</strong> B.E. Mechanical Engineering final-year academic project.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Internship &amp; Training</h2>
+      <ul>
+        <li><strong>ZF Rane Automotive India Private Limited, Chennai (Feb 2024):</strong> Industrial Intern (In-Plant Training) — shop-floor operations, quality inspection, and plant safety.</li>
+        <li><strong>Sarva Sudarsanaa Academy, Tambaram, Chennai:</strong> AutoCAD 2D (02-Aug-2026, ~60 hrs), AVEVA E3D (14-Oct-2026, ~60 hrs), SmartPlant 3D (26-Nov-2026, ~60 hrs), Primavera P6 (28-Dec-2026, ~60 hrs).</li>
+        <li><strong>EPC Oil &amp; Gas Piping Mentorship:</strong> Industry Level AutoCAD Design, P&amp;ID Reading &amp; Drafting, Oil &amp; Gas Technical Training.</li>
+        <li><strong>NPTEL Certifications:</strong> The Joy of Computing using Python; Advanced Machining Processes; Design Practice II.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education &amp; Languages</h2>
+      <p><strong>B.E. Mechanical Engineering (2022–2026)</strong> — Dhaanish Ahmed College of Engineering, Chennai (Anna University) | CGPA: 8.2/10 (degree certificate awaiting issuance)</p>
+      <p class="muted">HSC (12th): 64.83% (2022) | SSLC (10th): 65.8% (2020)</p>
+      <p class="muted" style="margin-top:8px;"><strong>Languages:</strong> English (Professional) | Tamil (Native) | Hindi (Conversational) | Arabic (Basic Understanding)</p>
+    </section>
+  </div>
+</body>
+</html>
